@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://cbm-nutrition.vercel.app/sitemap.xml
